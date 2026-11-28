@@ -1,0 +1,575 @@
+[
+  {
+    "id": "mot-01-odak-baslama-esigi",
+    "part": 1,
+    "category": "odaklanma",
+    "tone": "net-disiplin",
+    "trigger_context": "masaya oturup ilk adimi atmakta zorlanildiginda",
+    "keywords": [
+      "odak",
+      "odaklanma",
+      "baslamak",
+      "ilk adim",
+      "erteleme",
+      "kararsizlik",
+      "harekete gecmek",
+      "zihin daginikligi"
+    ],
+    "message": "Zihnindeki en büyük engel çoğu zaman işin kendisi değil, ilk cümleyi kurmak veya ilk soruyu açmaktır. Mükemmel zamanı, tam hazır hissetmeyi ya da zihninin tamamen berraklaşmasını beklersen başlangıç hep ertelenir. Oysa hareket, hislerden önce gelir; ilk beş dakikalık dürüst bir başlangıç, zihne 'artık buradayız' sinyalini verir ve dağınık düşünceleri tek bir noktada toplar.",
+    "subtext": "Kendine bütün konuyu bitirme sözü verme; sadece tek bir sayfa aç, tek bir paragraf oku ya da tek bir soruyu kalemi eline alarak çözmeye başla.",
+    "focus_tip": "5 Dakika Kuralı: Kronometreyi 5 dakikaya kur ve yalnızca o süre boyunca tek bir işe bak; süre dolduğunda durmak istersen durma hakkını kendinde tut."
+  },
+  {
+    "id": "mot-02-odak-tek-kanal",
+    "part": 1,
+    "category": "odaklanma",
+    "tone": "sakin-net",
+    "trigger_context": "ayni anda birden fazla sekmeye, bildirime veya ise bolunuldugunde",
+    "keywords": [
+      "dikkat daginikligi",
+      "bildirim",
+      "coklu gorev",
+      "multitasking",
+      "tek is",
+      "dikkat",
+      "konsantrasyon",
+      "kopmak"
+    ],
+    "message": "Aynı anda üç işle ilgilenmek hız kazandırmaz; dikkati ince dilimlere bölüp her birinden biraz daha eksiltir. Bir bildirim sesi ya da merakla açılan kısa bir sekme, zihnini o anki konudan koparıp geri dönmen için ekstra enerji harcatır. Gerçek odaklanma, her şeyi aynı anda yapmakta değil; o an yalnızca tek bir pencereye tam ağırlığını verebilmektedir.",
+    "subtext": "Çalışma süresince telefonunu ulaşamayacağın bir yere koy, gereksiz sekmeleri kapat ve dikkatini tek bir hedefe kilitle.",
+    "focus_tip": "Tek Pencere Kuralı: Ekranda ya da masada o an üzerinde çalıştığın işten başka hiçbir açık kaynak bırakma."
+  },
+  {
+    "id": "mot-03-odak-zihinsel-gurultu",
+    "part": 1,
+    "category": "odaklanma",
+    "tone": "sakin-destekleyici",
+    "trigger_context": "kafanin icinde cok fazla dusunce, plan veya kaygi dondugunde",
+    "keywords": [
+      "kafa karisikligi",
+      "zihinsel gurultu",
+      "kaygi",
+      "dusunce",
+      "bunalmak",
+      "toparlanmak",
+      "sadelestirmek"
+    ],
+    "message": "Aklında aynı anda onlarca düşünce, yarım kalmış iş ve gelecek ihtimali dönüyorsa zihninin yorulması çok normaldir. Tüm bu gürültüyü kafanın içinde tutmaya çalışmak, açık kalmış onlarca arka plan programıyla çalışmaya benzer. Düşüncelerini bir kâğıda döktüğünde onları unutmazsın; sadece zihnini o yükten kurtarıp şu ana yer açarsın.",
+    "subtext": "Aklını kurcalayan şeyleri hızlıca bir kâğıda not al ve bugün için yalnızca tek bir öncelik belirle.",
+    "focus_tip": "Zihin Boşaltma: 2 dakika boyunca aklındaki her şeyi yazıya dök, sonra listenin içinden sadece ilk yapacağın adımı seç."
+  },
+  {
+    "id": "mot-04-odak-derinlik",
+    "part": 1,
+    "category": "odaklanma",
+    "tone": "gaza-getirici",
+    "trigger_context": "yuzeysel gecislerden derin ve verimli calismaya gecmek istendiginde",
+    "keywords": [
+      "derin odak",
+      "verimlilik",
+      "kaliteli calisma",
+      "yuzeysel",
+      "derinlesmek",
+      "anlamak",
+      "ustalasmak"
+    ],
+    "message": "Saatlerce masada oturup hiçbir şey anlamadan sayfaları çevirmek, kısa ama tamamen odaklı bir çalışmanın yerini tutmaz. Asıl ilerleme, konunun yüzeyinde gezindiğin dakikalarda değil; 'Burası neden böyle oluyor?' diye durup derinleştiğin yerde başlar. Az ama derin çalışmak, hem hafızayı güçlendirir hem de kendine duyduğun güveni büyütür.",
+    "subtext": "Sadece zaman doldurmaya değil, okuduğun veya çözdüğün şeyi gerçekten kavramaya odaklan.",
+    "focus_tip": "Kendi Cümlenle Özet: Bir bölümü veya konuyu bitirdiğinde notlara bakmadan 3 cümleyle kendi dilinde özetle."
+  },
+  {
+    "id": "mot-05-odak-kayip-zaman",
+    "part": 1,
+    "category": "odaklanma",
+    "tone": "affedici-net",
+    "trigger_context": "gunun bir kismi bos veya daginik gectikten sonra sucluluk hissedildiginde",
+    "keywords": [
+      "zaman kaybi",
+      "gec kaldim",
+      "sucluluk",
+      "telafi",
+      "yeniden baslamak",
+      "bugun",
+      "simdi"
+    ],
+    "message": "Geçen saatlere üzülüp pişmanlık içinde vakit harcamak, elindeki kalan zamanı da eritir. Günün bir kısmının dağınık veya verimsiz geçmiş olması, kalan kısmının da öyle geçeceği anlamına gelmez. Önemli olan ne kadar zaman kaybettiğini saymak değil; şu andan itibaren elindeki zamanı en temiz şekilde değerlendirmektir.",
+    "subtext": "Geçmiş saatleri yargılamayı bırak; elindeki kalan zaman dilimi için gerçekçi ve net bir mini plan yap.",
+    "focus_tip": "Sıfırlama Anı: Derin bir nefes al, 'Şu andan itibaren elimdeki zamanı en iyi şekilde kullanıyorum' de ve ilk adıma geç."
+  },
+  {
+    "id": "mot-06-odak-dikkat-kopmasi",
+    "part": 1,
+    "category": "odaklanma",
+    "tone": "sakin-net",
+    "trigger_context": "calisirken sik sik dalip gidildiginde",
+    "keywords": [
+      "dalmak",
+      "hayal kurmak",
+      "dikkat kacmak",
+      "geri donmek",
+      "okurken dalmak",
+      "odak kaybi"
+    ],
+    "message": "Çalışırken zihninin ara sıra başka yerlere kayması insan olmanın doğal bir parçasıdır; bunu bir başarısızlık gibi görmene gerek yok. Asıl mesele dalıp gitmemek değil, daldığını fark ettiğin anda hiç kızmadan ve oyalanmadan tekrar satıra dönebilmektir. Her geri dönüş, dikkat kasını biraz daha güçlendirir.",
+    "subtext": "Dikkatin dağıldığını fark ettiğinde kendini suçlamak yerine sadece kaldığın satıra veya soruya geri dön.",
+    "focus_tip": "Fark Et ve Dön: Daldığını anladığın an parmağını veya kalemini kaldığın kelimenin üzerine koyup cümleyi baştan al."
+  }
+,
+  {
+    "id": "mot-07-sinav-zor-konular",
+    "part": 2,
+    "category": "sinav-disiplini",
+    "tone": "gaza-getirici",
+    "trigger_context": "bir konu ilk okumada anlasilmadiginda veya karmasik geldiginde",
+    "keywords": [
+      "zor konu",
+      "anlamadim",
+      "karmasik",
+      "konu calisma",
+      "ilk bakis",
+      "ogrenme",
+      "sabir",
+      "kavramak"
+    ],
+    "message": "Bir konunun ilk okumada tam oturmaması, senin o konuyu öğrenemeyeceğin anlamına gelmez. Yeni bilgiler zihinde ilk anda parça parça durur; ancak farklı örneklerle, kısa tekrarlarla ve sorularla temas ettikçe taşlar yerine oturur. Bugün sana yabancı ve karışık gelen bir başlık, yarın en rahat çözdüğün alanlardan birine dönüşebilir.",
+    "subtext": "Konuyu tek seferde yutmaya çalışma; önce genel çerçeveyi gör, takıldığın noktayı işaretle ve küçük parçalar halinde tekrar dön.",
+    "focus_tip": "Parçala ve Dön: Anlamadığın kısmı saatlerce kilitlenip beklemek yerine not al, bir sonraki adıma geç ve kısa bir süre sonra taze gözle tekrar bak."
+  },
+  {
+    "id": "mot-08-sinav-yanlis-sorular",
+    "part": 2,
+    "category": "sinav-disiplini",
+    "tone": "net-disiplin",
+    "trigger_context": "testlerde yanlis cikan sorular moral bozdugunda",
+    "keywords": [
+      "yanlis soru",
+      "test",
+      "soru cozumu",
+      "hata",
+      "net",
+      "dogru sayisi",
+      "gelisim",
+      "analiz"
+    ],
+    "message": "Test çözerken karşına çıkan yanlış sorular düşmanın değil, doğrudan gelişim haritandır. Zaten bildiğin soruları arka arkaya çözmek sana rahatlık verir ama asıl büyümeyi sağlayan şey, gözünden kaçan o ince ayrıntıyı yakalamaktır. Bugün yakaladığın her hata, gerçek sınavda ya da oyunda önüne çıkabilecek bir sürprizi şimdiden etkisiz hale getirir.",
+    "subtext": "Soru sayısını şişirmek yerine yanlış yaptığın soruların neden yanlış çıktığını tek cümleyle tespit et.",
+    "focus_tip": "Hata Sebebi Etiketi: Her yanlış sorunun yanına 'dikkat hatası', 'kavram eksikliği' veya 'çeldirici tuzağı' yazarak zayıf noktanı görünür kıl."
+  },
+  {
+    "id": "mot-09-sinav-soru-cozme-ritmi",
+    "part": 2,
+    "category": "sinav-disiplini",
+    "tone": "gaza-getirici",
+    "trigger_context": "soru cozmeye baslamakta veya tempoyu korumakta zorlanildiginda",
+    "keywords": [
+      "soru cozmek",
+      "tempo",
+      "ritim",
+      "deneme",
+      "pratigi",
+      "hiz",
+      "okudugunu anlama"
+    ],
+    "message": "Sınav hazırlığında bilgiyi zihinde tutmak kadar, o bilgiyi soru kalıbının içinde doğru yerde çağırabilmek de belirleyicidir. Soru çözdükçe ifadelerin arkasındaki mantığı okumayı, çeldiricileri tanımayı ve zamanı daha dengeli yönetmeyi öğrenirsin. Ritmini yakaladığında her soru, zihninin daha keskin çalışmasını sağlayan bir antrenmana dönüşür.",
+    "subtext": "Soruyu aceleyle geçiştirmek yerine kökünü ve şıklarını dikkatle okuyarak kendi muhakemeni kur.",
+    "focus_tip": "Mini Blok Çalışması: Belirli sayıda soruluk küçük bir set seç ve dikkatini bölmeden tamamını bitirmeye odaklan."
+  },
+  {
+    "id": "mot-10-sinav-tekrar-gucu",
+    "part": 2,
+    "category": "sinav-disiplini",
+    "tone": "sakin-net",
+    "trigger_context": "calisilan konularin cabuk unutuldugu hissi olustugunda",
+    "keywords": [
+      "unutmak",
+      "tekrar",
+      "hafiza",
+      "kalici ogrenme",
+      "notlar",
+      "hatirlamak"
+    ],
+    "message": "Çalıştığın bir şeyi bir süre sonra hatırlamakta zorlanmak, zihninin zayıf olduğunu değil; tekrar aralığının henüz oturmadığını gösterir. Beyin, nadiren kullanılan bilgileri ayıklama eğilimindedir ama düzenli aralıklarla geri çağrılan bilgileri kalıcı dosyaya taşır. Kısa ve düzenli tekrarlar, saatlerce baştan sona yeniden okumaktan çok daha etkilidir.",
+    "subtext": "Yeni bir konuya geçmeden önce dün ya da birkaç gün önce çalıştığın başlığa kısa bir göz at.",
+    "focus_tip": "Hatırlama Testi: Sayfaya bakmadan önce o konudan aklında kalan temel kavramları zihninden veya kâğıttan say."
+  },
+  {
+    "id": "mot-11-sinav-celdirici-farkindaligi",
+    "part": 2,
+    "category": "sinav-disiplini",
+    "tone": "net-disiplin",
+    "trigger_context": "siklar arasinda kararsiz kalindiginda veya tuzak sorulara dusuldugunde",
+    "keywords": [
+      "celdirici",
+      "siklar",
+      "kararsiz kalmak",
+      "dikkatli okumak",
+      "kesinlikle",
+      "soru tuzagi"
+    ],
+    "message": "Sorulardaki çeldiriciler çoğu zaman tamamen saçma ifadelerden değil, yarısı doğru görünen veya bağlamından koparılmış cümlelerden kurulur. Aceleyle ilk tanıdık gelen şıkka yönelmek yerine sorunun tam olarak neyi sorduğunu ve hangi ifadelerin abartılı ya da eksik olduğunu kontrol etmek fark yaratır. Soğukkanlı okuma, yanlış şıkların maskesini hızlıca düşürür.",
+    "subtext": "Kararsız kaldığında sadece 'Bu doğru mu?' diye değil, 'Bu şıkkı yanlış kılan tek bir kelime var mı?' diye sor.",
+    "focus_tip": "Anahtar Kelime Altı Çizme: Soru kökündeki sınırlandırıcı ifadeleri belirle ve şıkları doğrudan o sınıra göre ele."
+  },
+  {
+    "id": "mot-12-sinav-hazirlik-guveni",
+    "part": 2,
+    "category": "sinav-disiplini",
+    "tone": "gaza-getirici",
+    "trigger_context": "eksik konular yuzunden yetersizlik hissi basladiginda",
+    "keywords": [
+      "eksik konu",
+      "yetismeyecek",
+      "yetersizlik",
+      "sinav kaygisi",
+      "hazirlik",
+      "ilerlemek"
+    ],
+    "message": "Her şeyi kusursuz bilmeden hiçbir sınava veya göreve tam hazır hissedemeyebilirsin; bu his çoğu öğrencinin ortak deneyimidir. Önemli olan her başlığı yüzde yüz mükemmelleştirmeyi beklemek değil, elindeki zamanı en verimli sırayla değerlendirip her gün biraz daha sağlamlaşmaktır. Tamamladığın her adım, belirsizliğin yerini netliğe bırakmasını sağlar.",
+    "subtext": "Eksiklerin listesine bakıp donmak yerine bugün kapatabileceğin en somut bir veya iki başlığa odaklan.",
+    "focus_tip": "Öncelik Sırası: konuları 'hem önemli hem yakın' olandan başlayarak sırala ve ilk sıradakini bitirmeden diğerine geçme."
+  }
+,
+  {
+    "id": "mot-13-pes-etmeme-yorgunluk",
+    "part": 3,
+    "category": "pes-etmemek",
+    "tone": "sakin-destekleyici",
+    "trigger_context": "zihinsel veya bedensel yorgunluk nedeniyle devam etmekte zorlanildiginda",
+    "keywords": [
+      "yoruldum",
+      "yorgunluk",
+      "bitkin",
+      "tukenmek",
+      "enerji dusuklugu",
+      "birakmak",
+      "devam etmek"
+    ],
+    "message": "Yorgun hissetmek senin yetersiz olduğunu değil, uzun süredir bir şeyler taşıdığını gösterir. Her gün aynı yüksek tempoda uyanmak mümkün değildir; asıl dayanıklılık, enerjin düştüğünde bile tamamen kopmadan ritmi yumuşatarak yolda kalabilmektir. Küçük ama samimi bir ilerleme, hiç adım atmamaktan her zaman daha değerlidir.",
+    "subtext": "Kendini zorla tüketmek yerine yorgunluğunu kabul et ve bugün için daha hafif ama gerçekçi bir hedef belirle.",
+    "focus_tip": "Düşük Enerji Modu: Gücün azaldığında ağır görevler yerine yalnızca tek bir küçük işi bitir ve zihnini gereksiz baskıdan kurtar."
+  },
+  {
+    "id": "mot-14-pes-etmeme-erteleme-dongusu",
+    "part": 3,
+    "category": "pes-etmemek",
+    "tone": "net-disiplin",
+    "trigger_context": "onemli bir gorev surekli yarin veya sonra denecek sekilde ertelendiginde",
+    "keywords": [
+      "erteleme",
+      "sonra yaparim",
+      "usengeclik",
+      "tembellik",
+      "bahane",
+      "erteleme dongusu",
+      "simdi yap"
+    ],
+    "message": "Erteleme davranışı çoğu zaman tembellikten değil, işin yarattığı belirsizlikten veya huzursuzluktan kaçma isteğinden doğar. İşi erteledikçe o görev kafanın içinde büyür ve gözünde daha da zor bir hale gelir. Halbuki onu küçültüp eline aldığın an, kafandaki o ağır yükün önemli bir kısmı çözülmeye başlar.",
+    "subtext": "Kendine 'Şimdi yapmazsam ne olur?' yerine 'Şimdi küçültebileceğim en ufak parça hangisi?' diye sor.",
+    "focus_tip": "Engeli Küçültme: Görevi 'büyük bir iş' olarak değil, yalnızca 10 dakikada tamamlanabilecek tek bir parça olarak tanımla."
+  },
+  {
+    "id": "mot-15-pes-etmeme-tikanma-ani",
+    "part": 3,
+    "category": "pes-etmemek",
+    "tone": "sakin-net",
+    "trigger_context": "bir problemde, kodda veya konuda takilip ileri gidilemediginde",
+    "keywords": [
+      "tikanmak",
+      "cozemedim",
+      "takilmak",
+      "hata",
+      "kilitlenmek",
+      "yeni bakis",
+      "cozum"
+    ],
+    "message": "Bir noktada takılıp kalmak sürecin bittiği anlamına gelmez; sadece mevcut yaklaşımının o kilidi açmaya yetmediğini gösterir. Aynı düğümü sertçe çekmeye devam etmek ipi daha da sıkıştırır. Kısa bir uzaklaşma, farklı bir açıdan bakmak ya da sorunu en basit parçalarına ayırmak genellikle düğümü çözen ilk kıvılcımı verir.",
+    "subtext": "Saatlerce aynı satıra veya sayfaya bakıp kilitlenmek yerine birkaç dakikalığına uzaklaş ve problemi en baştan sadeleştir.",
+    "focus_tip": "Sıfırdan İnceleme: Sorunu en temel varsayımına kadar geri sar ve 'Kesin doğru bildiğim hangi noktada yanılıyor olabilirim?' diye kontrol et."
+  },
+  {
+    "id": "mot-16-pes-etmeme-moral-dusuklugu",
+    "part": 3,
+    "category": "pes-etmemek",
+    "tone": "affedici-destekleyici",
+    "trigger_context": "beklenen sonuc alinamadiginda veya moral bozuldugunda",
+    "keywords": [
+      "moral bozuklugu",
+      "hayal kirikligi",
+      "olmadi",
+      "basarisizlik hissi",
+      "moral",
+      "toparlanmak",
+      "umut"
+    ],
+    "message": "Emek verdiğin bir şeyin hemen istediğin sonucu vermemesi moralini bozabilir; bu hayal kırıklığı gayet anlaşılır. Ancak tek bir aksilik ya da düşük sonuç, bugüne kadar biriktirdiğin emeği ve potansiyeli silmez. Gelişim düz bir çizgi halinde değil; inişler, düzlükler ve yeni sıçramalarla ilerleyen canlı bir süreçtir.",
+    "subtext": "Tek bir kötü sonucu tüm yolculuğun özeti gibi görme; nelerin işe yaradığını ve nelerin değişmesi gerektiğini sakinlikle değerlendir.",
+    "focus_tip": "Geri Adım ve Gözlem: Moralin düştüğünde büyük kararlar alma; önce nefesini düzenle ve sadece bugün yapabileceğin tek bir iyi şeye odaklan."
+  },
+  {
+    "id": "mot-17-pes-etmeme-disiplin-irade",
+    "part": 3,
+    "category": "pes-etmemek",
+    "tone": "gaza-getirici",
+    "trigger_context": "heves ve motivasyon azaldiginda isi disipline devretmek gerektiginde",
+    "keywords": [
+      "motivasyon bitti",
+      "heves kalmadi",
+      "disiplin",
+      "kararlilik",
+      "soz vermek",
+      "irade",
+      "surdurmek"
+    ],
+    "message": "Her gün yüksek bir hevesle uyanmak mümkün değil; heves geldiğinde işler kolaylaşır ama gittiğinde devreye disiplin girer. Disiplin, kendini zorlamak için kendine eziyet etmek değil; o an canın istemese bile verdiğin söze ve hedefe sadık kalabilmektir. İştahın olmadığı günlerde atılan adımlar, karakterini en çok güçlendiren adımlardır.",
+    "subtext": "İçindeki hevesin gelmesini beklemeden, önceden belirlediğin küçük rutini sakin ve kararlı bir şekilde devreye al.",
+    "focus_tip": "Rutin Koruması: Hevesin sıfıra yakın olduğu günlerde bile hedefin tamamını değil, minimum sürdürme dozunu mutlaka tamamla."
+  },
+  {
+    "id": "mot-18-pes-etmeme-vazgecmeme",
+    "part": 3,
+    "category": "pes-etmemek",
+    "tone": "gaza-getirici",
+    "trigger_context": "tam vazgecmek uzereyken iceriden bir dayanma gucu cagirildiginda",
+    "keywords": [
+      "vazgecmek",
+      "pes etmek",
+      "dayanmak",
+      "sonuna kadar",
+      "direnmek",
+      "azim",
+      "vazgecme"
+    ],
+    "message": "Birçok şey tam sonuç vermeye yakınken, insanın en çok yorulduğu ve 'Acaba değiyor mu?' diye sorduğu anda yarıda bırakılır. Şu an zorlanıyor olman yanlış yolda olduğunu değil, sınırlarını genişlettiğini gösterir. Henüz bitmedi; bir adım daha atabildiğin sürece her şey hâlâ değişebilir.",
+    "subtext": "Büyük resmi düşünüp gözünü korkutmak yerine yalnızca bir sonraki küçük adımı tamamlamaya odaklan.",
+    "focus_tip": "Tek Adım Odağı: 'Bütün yolu nasıl bitireceğim?' sorusu yerine 'Şu an atabileceğim bir sonraki tek adım ne?' sorusuna cevap ver."
+  }
+,
+  {
+    "id": "mot-19-istikrar-kucuk-adimlar",
+    "part": 4,
+    "category": "istikrar-hedefler",
+    "tone": "sakin-net",
+    "trigger_context": "buyuk hedefler karsisinda kucuk adimlarin degeri sorgulandiginda",
+    "keywords": [
+      "istikrar",
+      "kucuk adimlar",
+      "tutarlilik",
+      "hedef",
+      "uzun vadeli",
+      "aliskanlik",
+      "birikim"
+    ],
+    "message": "Hayatta kalıcı dönüşümler nadiren tek bir gecede alınan ani kararlarla değil, sıradan günlerde tekrarlanan küçük alışkanlıklarla oluşur. Bugün attığın küçücük bir adım tek başına önemsiz görünebilir; ama haftalar ve aylar boyunca üst üste eklendiğinde ortaya çıkan toplam güç kimseyi şaşırtmaz. İstikrar, hızdan her zaman daha güvenilir bir pusuladır.",
+    "subtext": "Kendini tek bir günün performansıyla ölçmek yerine, her gün o hedefle bağını koparmamaya odaklan.",
+    "focus_tip": "Zinciri Kırmama: Her gün yapabileceğin en sade ve en ulaşılabilir hedefi belirle; önemli olan rekor kırmak değil, sürekliliği korumak."
+  },
+  {
+    "id": "mot-20-istikrar-sabir-sureci",
+    "part": 4,
+    "category": "istikrar-hedefler",
+    "tone": "sakin-destekleyici",
+    "trigger_context": "emek verildigi halde sonucun hemen gorulmedigi bekleme donemlerinde",
+    "keywords": [
+      "sabir",
+      "beklemek",
+      "sonuc",
+      "meyve vermek",
+      "zaman",
+      "olgunlasmak",
+      "acele etmek"
+    ],
+    "message": "Toprağa atılan tohumun filizlenmesini beklerken yüzeyde hiçbir şey olmuyormuş gibi görünür; oysa asıl hazırlık yerin altında sessizce sürer. Emek verdiğin, öğrendiğin ve inşa ettiğin her şey de benzer bir olgunlaşma sürecinden geçer. Sabır pasifçe oturmak değildir; doğru zemini koruyarak zamanın kendi işini yapmasına izin vermektir.",
+    "subtext": "Sonucu zorlamak yerine süreci beslemeye devam et; emeğinin karşılığı doğru zamanda mutlaka görünür hale gelir.",
+    "focus_tip": "Süreç Odaklı Kontrol: Kendine 'Ne zaman bitecek?' yerine 'Bugün bu süreci daha iyi hale getirmek için ne yaptım?' diye sor."
+  },
+  {
+    "id": "mot-21-istikrar-buyuk-resim",
+    "part": 4,
+    "category": "istikrar-hedefler",
+    "tone": "gaza-getirici",
+    "trigger_context": "gunluk ufak aksilikler yuzunden asil hedef unuttuldugunda",
+    "keywords": [
+      "buyuk resim",
+      "vizyon",
+      "hedef",
+      "neden basladim",
+      "yon",
+      "gelecek",
+      "amac"
+    ],
+    "message": "Günlük ufak aksaklıklar, dağınık saatler ya da moral bozan anlar bazen gözünü hedefin tamamından ayırıp önündeki küçük çakıllara takmana neden olur. Böyle anlarda bir adım geri çekilip 'Ben bu yola neden çıkmıştım ve nereye varmak istiyorum?' sorusunu sormak yönünü netleştirir. Büyük resim net olduğunda küçük engeller gözünde çok daha yönetilebilir görünür.",
+    "subtext": "Bugünkü tek bir pürüzün bütün yolculuğunu gölgelemesine izin verme; asıl amacını kendine yeniden hatırlat.",
+    "focus_tip": "Pusula Kontrolü: Çalışmaya başlamadan önce hedefinin seni neden heyecanlandırdığını veya neden önemli olduğunu tek cümleyle hatırla."
+  },
+  {
+    "id": "mot-22-istikrar-oz-guven",
+    "part": 4,
+    "category": "istikrar-hedefler",
+    "tone": "gaza-getirici",
+    "trigger_context": "kendine guven azaldiginda veya basarabileceginden suphe edildiginde",
+    "keywords": [
+      "ozguven",
+      "guven",
+      "suphe",
+      "yapabilir miyim",
+      "inanmak",
+      "kendi gucun",
+      "basari"
+    ],
+    "message": "Özgüven çoğu zaman yalnızca kuru bir telkinle değil, kendine verdiğin küçük sözleri tuttuğunu gördükçe büyür. Daha önce zorlandığın ama üstesinden geldiğin anları hatırlamak, bugünkü şüphelerin sesini kısar. Her şeyi en baştan bilmek zorunda değilsin; gerektiğinde öğrenecek, deneyecek ve toparlayacak güce sahipsin.",
+    "subtext": "Kendine haksız eleştiriler yöneltmek yerine bugüne kadar aştığın zorlukları ve tamamladığın işleri hatırla.",
+    "focus_tip": "Kanıt Listesi: Daha önce başardığın veya zorlanıp da çözdüğün 3 somut durumu aklından geçir ve o gücü bugüne taşı."
+  },
+  {
+    "id": "mot-23-istikrar-karsilastirma-tuzagi",
+    "part": 4,
+    "category": "istikrar-hedefler",
+    "tone": "sakin-net",
+    "trigger_context": "baskalarinin hizi veya basarisiyla kendini kiyaslayip geri kalmis hissedildiginde",
+    "keywords": [
+      "kiyaslama",
+      "karsilastirmak",
+      "geri kalmak",
+      "baskalari",
+      "kendi yolun",
+      "yarismak",
+      "tempo"
+    ],
+    "message": "Başkalarının vitrinine veya ulaştığı noktaya bakıp kendi başlangıç çizgini küçümsemek, enerjini boşa harcayan en yaygın tuzaklardan biridir. Herkesin şartları, başlangıç noktası, imkânları ve öğrenme hızı farklıdır. Senin asıl rakibin başkaları değil, dünkü halindir; kendi çizginde ilerledikçe doğru hızını da bulursun.",
+    "subtext": "Gözünü başkalarının temposundan çekip kendi planına ve kendi gelişim çizgine çevir.",
+    "focus_tip": "Kendi Çizgin: Bugün kendinle ilgili tek kıyas ölçütün 'Düne göre neyi daha iyi yaptım?' sorusu olsun."
+  },
+  {
+    "id": "mot-24-istikrar-bagimsiz-ilerleme",
+    "part": 4,
+    "category": "istikrar-hedefler",
+    "tone": "net-disiplin",
+    "trigger_context": "disaridan onay veya alkis beklenmeden kendi yolunda ilerlemek gerektiginde",
+    "keywords": [
+      "onay beklemek",
+      "ic motivasyon",
+      "bagimsiz",
+      "kendi basina",
+      "sessiz ilerlemek",
+      "kararlilik"
+    ],
+    "message": "En sağlam emekler çoğu zaman kimse bakmıyorken, alkış veya anında övgü gelmezken verilen sessiz emeklerdir. Dışarıdan gelen takdir güzel bir bonus olabilir ama asıl motorun kendi içindeki sorumluluk ve merak olmalıdır. Kendi yolunu sessizce inşa ettiğinde, sonuçlar zaten kendi adına konuşur.",
+    "subtext": "Yapılan işin hemen fark edilmesini beklemeden, kendi standartlarına ve hedeflerine sadık kalarak ilerle.",
+    "focus_tip": "Sessiz İlerleme: Gürültü çıkarmadan, planlı şekilde ve kimsenin onayına ihtiyaç duymadan bir sonraki bloğu tamamla."
+  }
+,
+  {
+    "id": "mot-25-mola-bilincli-dinlenme",
+    "part": 5,
+    "category": "mola-toparlanma",
+    "tone": "sakin-destekleyici",
+    "trigger_context": "uzun suren calisma sonrasinda zihinsel doyum ve mola zamani geldiginde",
+    "keywords": [
+      "mola",
+      "dinlenmek",
+      "nefes almak",
+      "zihin dinlendirme",
+      "ara vermek",
+      "toparlanmak",
+      "denge"
+    ],
+    "message": "Mola vermek işten kaçmak değil, zihnin öğrendiklerini sindirmesi ve yeniden berraklaşması için gerekli doğal bir aşamadır. Ara vermeden sürdürülen yoğun çaba bir süre sonra verimi düşürür ve dikkati köreltir. Bilinçli verilen kısa bir mola, sonraki çalışma bloğuna çok daha taze ve güçlü girmeni sağlar.",
+    "subtext": "Çalışmaya kısa bir ara ver; ekran başından uzaklaş, omuzlarını gevşet ve zihnine nefes alacak alan aç.",
+    "focus_tip": "Gerçek Mola: Molada yeni bilgi yüklemek ya da zihni yoracak içeriklere boğulmak yerine su iç, esne veya pencereden dışarıya bak."
+  },
+  {
+    "id": "mot-26-mola-ekran-detoksu",
+    "part": 5,
+    "category": "mola-toparlanma",
+    "tone": "sakin-net",
+    "trigger_context": "ekran karsisinda uzun saatler gecirildiginde goz ve zihin yorgunlugu olustugunda",
+    "keywords": [
+      "ekran",
+      "goz yorgunlugu",
+      "telefon",
+      "sosyal medya",
+      "dijital yorgunluk",
+      "uzaklasmak",
+      "goz dinlendirme"
+    ],
+    "message": "Sürekli parlayan ekranlara ve hızla akan içeriklere maruz kalmak, zihnin dikkat eşiklerini yorup huzursuzluk yaratabilir. Gözlerin ve zihnin doğal bir odak ritmine ve uzak mesafe dinlenmesine ihtiyaç duyar. Ekranı birkaç dakikalığına kenara bırakmak, zihindeki o sürekli tetikte olma halini yatıştırır.",
+    "subtext": "Mola süresini kaydırma yaparak değil; gözlerini dinlendirerek, hareket ederek ya da kısa bir yürüyüşle geçir.",
+    "focus_tip": "20-20-20 Yaklaşımı: Her 20 dakikada bir, yaklaşık 20 saniye boyunca en az 6 metre (20 adım) uzaktaki bir noktaya bakarak göz kaslarını gevşet."
+  },
+  {
+    "id": "mot-27-mola-bedensel-tazeleme",
+    "part": 5,
+    "category": "mola-toparlanma",
+    "tone": "gaza-getirici",
+    "trigger_context": "uzun sure oturmak veya hareketsizlik nedeniyle uyusukluk hissedildiginde",
+    "keywords": [
+      "uyusukluk",
+      "hareket",
+      "esneme",
+      "su icmek",
+      "temiz hava",
+      "canlanmak",
+      "beden"
+    ],
+    "message": "Zihin ve beden birbirinden ayrı iki kutu değildir; uzun süre hareketsiz kalmak veya susuzluk bile zihni ağırlaştırabilir. Bazen ihtiyacın olan şey yeni bir yöntem değil, ayağa kalkmak, omuzları açmak, bir bardak su içmek ve biraz temiz hava almaktır. Beden canlandığında zihin de peşinden gelir.",
+    "subtext": "Sandalyeden kalk, birkaç esneme hareketi yap, su iç ve pencereyi açarak ortama taze hava al.",
+    "focus_tip": "2 Dakikalık Canlanma: Ayağa kalk, boyun ve omuzlarını yavaşça esnet, bir bardak su iç ve öyle masaya dön."
+  },
+  {
+    "id": "mot-28-kapanis-gun-degerlendirmesi",
+    "part": 5,
+    "category": "gun-kapanisi",
+    "tone": "sakin-destekleyici",
+    "trigger_context": "gunun sonunda yapilanlari degerlendirip zihni kapatmak istendiginde",
+    "keywords": [
+      "gun sonu",
+      "aksam",
+      "degerlendirme",
+      "bugun ne yaptim",
+      "kapanis",
+      "huzur",
+      "tesekkur"
+    ],
+    "message": "Günü bitirirken yalnızca yarım kalan şeylere değil, bugün ortaya koyduğun çabaya ve tamamladığın adımlara da bakmak gerekir. Her gün kusursuz geçmeyebilir; ama elinden geleni dürüstçe ortaya koyduysan o günü gönül rahatlığıyla kapatabilirsin. Zihni günün yükünden arındırmak, ertesi güne sağlam uyanmanın anahtarıdır.",
+    "subtext": "Bugün tamamladığın en az iki adımı fark et ve kalan işleri yarına suçluluk duymadan devret.",
+    "focus_tip": "Akşam Kapanışı: 'Bugün neyi başardım, hangi küçük dersi çıkardım ve yarın ilk neyle başlayacağım?' sorularını tek seferde yanıtla."
+  },
+  {
+    "id": "mot-29-kapanis-yeni-gune-hazirlik",
+    "part": 5,
+    "category": "gun-kapanisi",
+    "tone": "net-disiplin",
+    "trigger_context": "ertesi gunun baslangicini kolaylastirmak ve sabah kararsizligini azaltmak istendiginde",
+    "keywords": [
+      "yarin",
+      "sabah",
+      "hazirlik",
+      "plan",
+      "uyku",
+      "baslangic hazirligi",
+      "duzen"
+    ],
+    "message": "Sabah uyandığında 'Bugün nereden başlasam?' diye düşünmek yerine, akşamdan bırakılmış net bir ilk adım büyük kolaylık sağlar. Küçük bir hazırlık, yarınki sabahın sürtünmesini azaltır ve zihnini ilk dakikalardan itibaren doğru rayına oturtur. İyi bir başlangıç çoğu zaman bir önceki akşamdan kurulur.",
+    "subtext": "Yarın ilk yapacağın işi şimdiden belirle ve çalışma alanını veya notlarını bir sonraki güne hazır halde bırak.",
+    "focus_tip": "Yarın İçin Tek Kanca: Yatmadan önce yarın sabah açacağın ilk kaynağı veya çözeceğin ilk soruyu netleştir."
+  },
+  {
+    "id": "mot-30-kapanis-yeni-sabah-enerjisi",
+    "part": 5,
+    "category": "gun-kapanisi",
+    "tone": "gaza-getirici",
+    "trigger_context": "yeni bir gune taze bir baslangic ve temiz bir sayfa ile girildiginde",
+    "keywords": [
+      "yeni gun",
+      "sabah",
+      "baslangic",
+      "yeni sayfa",
+      "umut",
+      "hazirim",
+      "gunaydin"
+    ],
+    "message": "Her yeni gün, dünün yorgunluğunu ve hatalarını geride bırakıp taze bir sayfa açmak için yeni bir fırsattır. Bütün bir yılı ya da bütün bir süreci tek günde çözmek zorunda değilsin; bugün yalnızca kendi payına düşen adımı atman yeterli. Odaklan, nefes al ve bu günü kendi lehine çevir.",
+    "subtext": "Güne telaşla değil, net bir niyet ve sakin bir odakla başla.",
+    "focus_tip": "Güne Odaklanma: İlk 15 dakikayı dağınık bildirimlere değil, günün en önemli ilk adımına ayır."
+  }
+]
